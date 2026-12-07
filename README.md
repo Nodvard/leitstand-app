@@ -1,3 +1,12 @@
-# Nodvard Leitstand – Update-Prüfsummen
+# Nodvard Leitstand: Prüfsummen für App-Updates
 
-Hier steht nur `update.json` mit der aktuellen Version der Leitstand-App und der SHA-256-Prüfsumme ihrer `app.asar`. Die App holt das neue Paket vom Leitstand-Server und spielt es nur ein, wenn die Prüfsumme mit dieser Datei übereinstimmt. So kann auch ein übernommener Server keinen fremden Code auf den PC bringen.
+Der Leitstand ist ein internes Werkzeug, mit dem das Nodvard-Projekt seine Entwicklung steuert. Er ist kein Produkt und nicht zur Installation durch Dritte gedacht.
+
+Dieses Repository enthält nur zwei Dateien, die die Leitstand-App beim Update abfragt:
+
+- `update.json`: aktuelle Version der App und die SHA-256-Prüfsumme ihres Pakets (`app.asar`). Die App lädt das Paket vom eigenen Server und übernimmt es nur, wenn die Prüfsumme mit diesem Eintrag übereinstimmt.
+- `installer.json`: Version, Größe und SHA-256-Prüfsumme des Windows-Installers. Der Installer ist nicht signiert und wird nicht öffentlich verteilt.
+
+Die Prüfsummen liegen absichtlich getrennt vom Update-Server, damit beide Angaben aus verschiedenen Quellen kommen.
+
+Mehr über Nodvard: https://nodvard.com
